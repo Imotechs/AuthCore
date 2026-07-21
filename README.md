@@ -109,7 +109,7 @@ Here's the API index page showing all implemented routes:
 
 ### Authentication Endpoints
 
-![Auth APIs](screenshots/authapis.png)
+![Auth APIs](/screenshots/authapis.png)
 
 ### RBAC Manager Endpoints
 
